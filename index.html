@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
 
 <head>
     <title>
@@ -18,9 +18,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="css/form.css">
+    <script src="js/loadmain.js"></script>
+
 
 </head>
-
 <body>
     <header>
         <div class="header_container">
@@ -68,7 +70,7 @@
                 </div>
             </div>
             <div class="header_button">
-                <button>Заказать звонок</button>
+                <button onclick='showShape()'>Заказать звонок</button>
             </div>
         </div>
     </header>
@@ -128,7 +130,142 @@
                 </div>
             </div>
         </section>
+        <section>
+            <div class="section_container">
+                <h2>О нас</h2>
+                <div class="sub_container">
+                    <div class="sub_text">
+                        <p>
+                            Сегодня «Домашняя гостиница» — одна из крупнейших в Пермском крае гостиничных сетей,
+                            динамично расширяющая географический охват и повышающая качество сервиса.
+                        </p>
+                    </div>
+                    <div class="sub_container_card">
+                        <div class="sub_card">
+                            <div class="sub_card_imnage">
+                                <img src="image/deal.svg" title="Клиенты" alt="Client">
+                            </div>
+                            <div class="sub_card_text">
+                                <p>40+</p>
+                                <p>Клиентов</p>
+                            </div>
+                        </div>
+                        <div class="sub_card">
+                            <div class="sub_card_imnage">
+                                <img src="image/review.svg" title="Отзывы" alt="review">
+                            </div>
+                            <div class="sub_card_text">
+                                <p>100+</p>
+                                <p>Отзывов</p>
+                            </div>
+                        </div>
+                        <div class="sub_card">
+                            <div class="sub_card_imnage">
+                                <img src="image/home.svg" title="Квартиры" alt="House">
+                            </div>
+                            <div class="sub_card_text">
+                                <p>9</p>
+                                <p>Квартир</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contact">
+            <div class="contact_container">
+                <div class="contact_info">
+                    <h2>Контакты</h2>
+                    <div class="container_links">
+                        <a href="">
+                            <div class="link_image">
+                                <img src="image/Address.svg" title="Адрес" alt="Адрес">
+                            </div>
+                            <p>Город Минск</p>
+                        </a>
+                        <a href="">
+                            <div class="link_image">
+                                <img src="image/Mail.svg" alt="Почта" title="Почта">
+                            </div>
+                            <p>mail@yandex.ru</p>
+                        </a>
+                        <a href="">
+                            <div class="link_image">
+                                <img src="image/phone2.svg" title="Телефон" alt="Телефон">
+                            </div>
+                            <p>+7 (919) 714-25-00</p>
+                        </a>
+                    </div>
+                    <div class="social_box">
+                        <div class="social_item">
+                            <div class="social_item_text">
+                                <img src="image/vk.svg" alt="Вконтакте" title="Вконтакте">
+                                <p>arendakvartir59</p>
+                            </div>
+                            <button><a href="">Подписаться</a></button>
+                        </div>
+                        <div class="social_item">
+                            <div class="social_item_text">
+                                <img src="image/instagramm.svg" alt="Инстаграмм" title="Инстаграмм">
+                                <p>arendakvartir59</p>
+                            </div>
+                            <button><a href="">Подписаться</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact_map">
+                    <div style="position:relative;overflow:hidden;"><a
+                            href="https://yandex.by/maps/157/minsk/?utm_medium=mapframe&utm_source=maps"
+                            style="color:#eee;font-size:12px;position:absolute;top:0px;">Минск</a><a
+                            href="https://yandex.by/maps/geo/53177019/?ll=27.727503%2C53.882847&utm_medium=mapframe&utm_source=maps&z=10.98"
+                            style="color:#eee;font-size:12px;position:absolute;top:14px;">Минск —
+                            Яндекс Карты</a><iframe
+                            src="https://yandex.by/map-widget/v1/?ll=27.727503%2C53.882847&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgg1MzE3NzAxORIc0JHQtdC70LDRgNGD0YHRjCwg0JzRltC90YHQuiIKDaJ-3EEV8ZtXQg%2C%2C&z=10.98"
+                            width="720" height="400" frameborder="1" allowfullscreen="true"
+                            style="position:relative;"></iframe></div>
+                </div>
+            </div>
+        </section>
+        <section class="review">
+            <div class="review_container">
+                <h2>Отзывы клиентов</h2>
+                <div class="reviews_details">
+                    <details>
+                        <summary><span>Пространство и планировка</span></summary>
+                        <p>
+                            Квартира оказалась очень просторной и грамотно спланированной — кухня-гостиная позволяет
+                            комфортно принимать гостей, а изолированные спальни дают необходимое уединение; также
+                            приятно удивило наличие большой кладовки, где можно хранить сезонные вещи и чемоданы.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>Ремонт и отделка</summary>
+                        <p>
+                            Сделан качественный современный ремонт с использованием дорогих и приятных материалов:
+                            паркетная доска в комнатах, керамогранит на кухне, натяжные потолки с грамотной подсветкой и
+                            качественная сантехника от известных брендов, что создает ощущение настоящего дома, а не
+                            временного жилья.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>Освещение и окна</summary>
+                        <p>Огромным плюсом являются панорамные окна во всю стену в гостиной — квартира буквально залита
+                            светом весь день, а вид на парк добавляет эстетического удовольствия; при этом окна очень
+                            качественные, абсолютно не пропускают уличный шум.</p>
+                    </details>
+                    <details>
+                        <summary>Мебель и обстановка</summary>
+                        <p>Мебель не просто новая, но и очень продуманная: удобный диван-кровать в гостиной,
+                            вместительные гардеробные системы в спальнях, рабочий стол с эргономичным креслом и много
+                            функциональных полок, что позволило сразу заехать и чувствовать себя комфортно.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
     </main>
+
+
     <footer>
         <div class="footer_container">
             <div class="footer_logo">

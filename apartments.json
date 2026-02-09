@@ -1,0 +1,83 @@
+{
+  "apartments": [
+    {
+      "id": 1,
+      "title": "Студия в центре",
+      "address": "ул. Тверская, 15, Москва",
+      "price": 45000,
+      "currency": "руб/мес",
+      "area": 35,
+      "rooms": 1,
+      "floor": 5,
+      "totalFloors": 9,
+      "district": "Центральный",
+      "metro": "Тверская",
+      "metroTime": 5,
+      "description": "Уютная студия с современным ремонтом, панорамными окнами. Идеально для одного человека.",
+      "amenities": ["Кондиционер", "Wi-Fi", "Стиральная машина", "Холодильник"],
+      "images": ["https://via.placeholder.com/400x300/FF6B6B/ffffff?text=Студия"],
+      "landlord": {
+        "name": "Александр",
+        "phone": "+7 (999) 123-45-67",
+        "rating": 4.8
+      },
+      "isAvailable": true,
+      "deposit": 90000
+    },
+    {
+      "id": 2,
+      "title": "2-комнатная на Ленинском",
+      "address": "Ленинский проспект, 85, Москва",
+      "price": 85000,
+      "currency": "руб/мес",
+      "area": 65,
+      "rooms": 2,
+      "floor": 3,
+      "totalFloors": 12,
+      "district": "Юго-Западный",
+      "metro": "Ленинский проспект",
+      "metroTime": 8,
+      "description": "Просторная двухкомнатная квартира с балконом, свежий ремонт. Вся необходимая техника.",
+      "amenities": ["Балкон", "Кондиционер", "Посудомоечная машина", "Телевизор", "Мебель"],
+      "images": ["https://via.placeholder.com/400x300/4ECDC4/ffffff?text=2-комн."],
+      "landlord": {
+        "name": "Мария",
+        "phone": "+7 (999) 987-65-43",
+        "rating": 4.9
+      },
+      "isAvailable": true,
+      "deposit": 170000
+    },
+    {
+      "id": 3,
+      "title": "3-комнатная в новостройке",
+      "address": "ул. Крылатские Холмы, 25, Москва",
+      "price": 120000,
+      "currency": "руб/мес",
+      "area": 95,
+      "rooms": 3,
+      "floor": 14,
+      "totalFloors": 22,
+      "district": "Западный",
+      "metro": "Крылатское",
+      "metroTime": 12,
+      "description": "Новая квартира с дизайнерским ремонтом, вид на парк. Подземный паркинг.",
+      "amenities": ["Парковка", "Консьерж", "Фитнес-центр", "Двор", "Детская площадка"],
+      "images": ["https://via.placeholder.com/400x300/45B7D1/ffffff?text=3-комн."],
+      "landlord": {
+        "name": "ООО 'Комфорт'",
+        "phone": "+7 (495) 222-33-44",
+        "rating": 4.5
+      },
+      "isAvailable": false,
+      "deposit": 240000
+    }
+  ],
+  "stats": {
+    "totalApartments": 3,
+    "availableNow": 2,
+    "averagePrice": 83333,
+    "minPrice": 45000,
+    "maxPrice": 120000
+  }
+}
