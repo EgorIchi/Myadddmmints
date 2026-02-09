@@ -1,5 +1,5 @@
 .footer_container {
-    background-image: url("../img.jpg");
+    background-image: url("../img-photoaidcom-darken.jpg");
     display: flex;
     align-items: center;
     justify-content: center;
@@ -7,7 +7,7 @@
     padding-bottom: 22px;
     background-repeat: no-repeat;
     background-size: cover;
-    box-shadow: #11111180;
+    
     /* Закруглённые углы, если нужно */
 
 
