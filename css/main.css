@@ -54,7 +54,8 @@ section {
 .container_card {
     display: flex;
     align-items: center;
-    column-gap: 35px;
+    gap: 35px;
+    flex-wrap: wrap;
 
 
 
@@ -62,7 +63,7 @@ section {
 
 .card_info {
     padding-block: 80px;
-    margin-bottom: 100px;
+
 
 }
 
@@ -282,6 +283,379 @@ details>p {
 
 
 
-body{
+body {
     position: relative;
+}
+
+.flats {
+    padding-block: 100px;
+    padding-inline: 80px;
+    background: rgba(43, 122, 241, 1);
+    ;
+}
+
+.flat_container h2 {
+    text-align: center;
+    font-weight: 800;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.f_container {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card_flat {
+    max-width: 450px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+
+}
+
+.card_flat .image_flat img {
+    border-radius: 10px;
+}
+
+.card_flat_button {
+    margin-top: 10px;
+}
+
+.card_flat_button button {
+    margin-top: 10px;
+    padding-block: 15px;
+    padding-inline: 30px;
+    font-weight: 600px;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: white;
+    border-radius: 25px;
+    /* background: linear-gradient(to right, #FF7A00, #FFB039);*/
+    border: 1px transparent;
+    background: linear-gradient(to right, #FF7A00, #FFB039);
+}
+
+.card_flat_info {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card_flat_info .metro_info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card_flat_info .adres_info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card_flat_info>.info {
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+}
+
+.card_flat_info>.info>.bed_info {
+    display: flex;
+    column-gap: 5px;
+    align-items: center;
+}
+
+.card_flat_info>.info>.bed_info span {
+    font-weight: bold;
+}
+
+.card_flat_info>.info>.room_info {
+    display: flex;
+    column-gap: 5px;
+    align-items: center;
+}
+
+.card_flat_info>.info>.room_info span {
+    font-weight: bold;
+}
+
+.card_flat_info>.info>.price_info {
+    display: flex;
+    column-gap: 5px;
+    align-items: center;
+}
+
+.card_flat_info>.info>.price_info span {
+    font-weight: bold;
+}
+
+.section_container {
+    padding-block: 100px;
+}
+
+
+
+
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    .header_container {
+
+        max-width: 720px;
+        background: none;
+
+    }
+
+
+}
+
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+    .header_container {
+        max-width: 960px;
+        padding-block: 80px;
+        background: none;
+        padding-inline: 15px;
+
+    }
+
+
+}
+
+@media screen and (min-width: 1200px) and (max-width: 1980px) {
+    .footer_container {
+        max-width: 1500px;
+
+
+    }
+
+}
+
+@media screen and (min-width: 320px) and (max-width: 575px) {
+    main {
+
+        max-width: 370px;
+        background: none;
+
+    }
+
+    section {
+        padding-inline: 15px;
+    }
+
+    .contact_container {
+        flex-direction: column;
+
+    }
+
+    .contact_info>h2 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .contact_container {
+        padding-right: 15px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .container_links>a {
+        justify-content: center;
+        flex-direction: column;
+        row-gap: 10px;
+    }
+
+    .social_item>button {
+        display: none;
+    }
+
+    .social_item {
+        justify-content: center;
+    }
+
+    .social_box {
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+
+    .flats {
+        padding-inline: 10px;
+    }
+
+    .contact_info>h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .contact_container {
+        padding-right: 15px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .container_links>a {
+        justify-content: center;
+    }
+
+    .social_item>button {
+        display: none;
+    }
+
+    .social_item {
+        justify-content: center;
+    }
+
+    .card_flat {
+        max-width: 400px;
+    }
+
+    .section_container h2 {
+        justify-content: center;
+        display: flex;
+    }
+
+    .sub_container {
+        flex-direction: column;
+    }
+
+    .sub_container_card {
+        flex-direction: column;
+        row-gap: 25px;
+    }
+
+    .sub_text>p {
+        display: flex;
+        text-align: center;
+        margin-bottom: 15px;
+        font-size: 19px;
+    }
+
+    .serction_container {
+        background: none;
+
+    }
+
+    .hero_image {
+        display: none;
+    }
+
+    .hero_text>h1 {
+        text-align: center;
+    }
+
+    .hero_text>p {
+        text-align: center;
+    }
+
+    .hero_text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .contact_map {
+        max-width: 320px;
+    }
+
+    .section_container {
+        padding-block: 50px;
+    }
+   
+    
+
+
+}
+
+
+
+
+
+
+
+
+/*
+@media screen and (max-width:1090px) {}
+
+@media screen and (max-width:1380px) {
+    .contact_container {
+        flex-wrap: wrap;
+        justify-items: center;
+        justify-content: center;
+    }
+
+    .container_links {
+        gap: 20px;
+        flex-direction: row;
+    }
+
+    .social_item {
+        display: none;
+    }
+
+    .contact_info>h2 {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:1280px) {
+    .sub_container {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width:1069px) {
+    .container_card {
+        justify-content: center;
+    }
+
+}
+
+@media screen and (max-width:1351px) {
+    .hero_image {
+        display: none;
+    }
+
+    .header_container {
+        background: none;
+        justify-content: space-between;
+    }
+
+    .serction_container {
+        background: none;
+        display: block;
+    }
+
+    .hero_text {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .hero_text button {
+        width: 50%;
+    }
+
+    .hero_text>h1 {
+        text-align: center;
+    }
+
+    .hero_text>p {
+        text-align: center;
+    }
+
+    .header_container>.header_links_contact {
+        display: none;
+    }
+    /*
+
 }

@@ -7,7 +7,8 @@
     padding-bottom: 22px;
     background-repeat: no-repeat;
     background-size: cover;
-    
+ 
+
     /* Закруглённые углы, если нужно */
 
 
@@ -78,3 +79,144 @@
 
 
 }
+
+.contact > span:hover{
+    transition: all 0.3s ease;
+    color:  #ffb700;
+}
+.contact > span:not(:hover){
+    transition: all 0.3s ease;
+    color:  white;
+}
+
+
+
+@media screen and (min-width: 576px) and (max-width: 767px) {
+    .footer_container {
+        justify-content: center ;
+        max-width: 576px ;
+        align-items: center ;
+        display: flex ;
+        flex-direction: column ;
+        row-gap: 25px ;
+        padding-block: 50px ;
+        padding-inline: 0px;
+    }
+
+    .footer_container>.footer_navbar {
+        display: none ;
+    }
+
+    .footer_links_contact {
+        flex-direction: column ; 
+        align-items: center ;
+        margin: 0px ;
+        row-gap: 25px ;
+
+    }
+
+    .footer_social_button {
+        margin: 0 ;
+    }
+
+    .link_contact a {
+        font-size: 18px ;
+    }
+}
+@media screen and (min-width: 768px) and (max-width: 991px)  {
+   .footer_container {
+        justify-content: center ;
+        max-width: 720px ;
+        align-items: center ;
+        display: flex ;
+        flex-direction: column ;
+        row-gap: 25px ;
+        padding-block: 50px ;
+        padding-inline: 0px;
+    }
+
+    .footer_container>.footer_navbar {
+        display: block ;
+    }
+
+    .footer_links_contact {
+        flex-direction: column ; 
+        align-items: center ;
+        margin: 0px ;
+        row-gap: 25px ;
+
+    }
+
+    .footer_social_button {
+        margin: 0 ;
+    }
+
+    .link_contact a {
+        font-size: 18px ;
+    }
+    .footer_container>.footer_navbar ul li a{
+        font-size: 18px;
+    }
+}
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+    .footer_container {
+        max-width: 960px;
+        padding-block: 80px;
+      
+    }
+    .footer_links_contact{
+        flex-direction: column;
+        row-gap: 20px;
+        align-items: start;
+    }
+    .footer_social_button{
+        margin-left: 0px;
+    }
+}
+@media screen and (min-width: 1200px) and (max-width: 1980px) {
+   .footer_container {
+        max-width: 1500px;
+     
+      
+    }
+
+}
+@media screen and (min-width: 320px) and (max-width: 575px) {
+    .footer_container{
+      justify-content: center ;
+        max-width: 320px;
+        align-items: center ;
+        display: flex ;
+        flex-direction: column ;
+        row-gap: 25px ;
+        padding-block: 50px ;
+        padding-inline: 15px;
+    }
+
+    .footer_container>.footer_navbar {
+        display: none ;
+    }
+
+    .footer_links_contact {
+        flex-direction: column ; 
+        align-items: center ;
+        margin: 0px ;
+        row-gap: 25px ;
+
+    }
+
+    .footer_social_button {
+        margin: 0 ;
+    }
+
+    .link_contact a {
+        font-size: 12px ;
+    }
+}
+
+
+/* ===== ПЛАНШЕТЫ БОЛЬШИЕ (768px и выше) ===== */
+
+
+
+
